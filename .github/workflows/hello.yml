@@ -1,7 +1,11 @@
 name: hello
-   on: [push, workflow_dispatch]
-   jobs:
-     say-hello:
-       runs-on: ubuntu-latest
-       steps:
-         - run: echo "Hello from GitHub Actions"
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello from GitHub Actions"
